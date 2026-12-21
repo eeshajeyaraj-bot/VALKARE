@@ -1,0 +1,23 @@
+# Web framework
+Django>=5.2,<5.3
+djangorestframework>=3.16,<3.17
+
+# ASGI server (also makes `runserver` support WebSockets)
+daphne>=4.1,<5
+channels>=4.2,<5
+channels-redis>=4.2,<5
+
+# Database (PostgreSQL: local Docker or Supabase)
+psycopg[binary]>=3.2,<4
+dj-database-url>=2.3,<4
+
+# Valkey client + Celery (the redis extra is the Valkey/Redis-protocol transport)
+valkey>=6.0,<7
+celery[redis]>=5.5,<6
+
+# Configuration
+python-dotenv>=1.0,<2
+
+# Testing
+pytest>=8.3,<9
+pytest-django>=4.9,<5
